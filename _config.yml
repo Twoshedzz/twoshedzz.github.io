@@ -213,6 +213,7 @@ exclude:
   - tools
   - README.md
   - POSTING.md
+  - CLAUDE.md
   - LICENSE
   - purgecss.js
   - "*.config.js"

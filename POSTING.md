@@ -95,6 +95,20 @@ git commit -m "Add post: my next post"
 git push
 ```
 
+## Doing it with Claude
+
+Three skills in `.claude/skills/` cover this workflow, and `CLAUDE.md` holds the
+voice and attribution rules they follow:
+
+- `/write-post` — draft a post around a theme and subject, in one of three modes:
+  **interview** (Claude asks, you talk, it writes up as a credited guest post),
+  **edit** (you write, Claude only cuts and queries) or **outline** (Claude
+  structures and researches, you write the prose).
+- `/post-image` — find, generate or wire up the cover and inline images, write the
+  alt text, and compress with `tools/optimise-post-image.sh`.
+- `/publish-post` — run the pre-flight checks, do the rename dance in step 3 above,
+  update `llms.txt`, build locally, then commit and push.
+
 ## Tips
 
 - Permalinks come from the post **title** (slugified) per `_config.yml`, e.g.
