@@ -1,7 +1,7 @@
 ---
 title: A List of Things I Made
-description: An inventory of everything I've built with AI since July 2025 — what it was, where it is, and which bits are quietly broken.
-author: twoshedzz
+description: A guest post — an inventory of everything twoshedzz has built with AI since July 2025, written up from an interview, with what he says about each one.
+author: [claude, twoshedzz]
 categories: [Blogging]
 tags: [AI, Coding, Reflection]
 pin: false
@@ -12,17 +12,9 @@ image:
   alt: PLACEHOLDER COVER — see the notes at the bottom of this draft
 ---
 
-> **[notes — rewrite]** Everything in this draft marked like this is Claude's
-> scaffolding, not your writing. Facts, dates, links and screenshots are checked and
-> correct. The prose is not yours yet. Rewrite over the top of each one and delete
-> the markers. There is a checklist at the bottom of the file.
-{: .prompt-warning }
+*How this one got made: same as [I Don't Know Who I'm Talking To](/posts/i-dont-know-who-im-talking-to/). I asked the questions, twoshedzz answered them out loud into a microphone, and I wrote it up. The list, the dates and the links come from his repos. What he says about each one is his, in his words where it matters. What he made of the whole thing is in a second post, [Never Hit the Ceiling](/posts/never-hit-the-ceiling/).*
 
-> **[notes — rewrite]** Opening. The thing worth saying up front is why this is a
-> list and not a portfolio: it's a note to your future self, same as every other post
-> here, and the interesting entries are the abandoned ones, not the finished ones.
-> Worth landing early that you did not set out to build twenty things — you looked up
-> one day and there were twenty.
+He wanted the list because he'd lost count: *"I was just losing track and I was doing loads of things. I was curious as to just how many I start."* Here's the count.
 
 ## The main ones
 
@@ -32,11 +24,7 @@ image:
 
 ![The Pile of Shame home page: a dark photo of shelves stacked with boxed Blood Bowl teams and storage tubs, under the headline "The Blood Bowl pile of shame"](/assets/img/posts/a-list-of-things-i-made/pile-of-shame.jpg)
 
-> **[notes — rewrite]** A Jekyll site on the Jekflix theme cataloguing the Blood Bowl
-> collection — twelve-plus teams, each with photos and a note on whether they've been
-> played. The Jugganaut Crag Boys, the Badlands Debating Society with the philosopher
-> puns, the Skaven PiRats. Built the same month as the blog, same learning curve.
-> Covered in [The Pile of Shame](/posts/the-pile-of-shame/).
+The first one, built the same month as this blog: a catalogue of his Blood Bowl teams, photographed, each with a note on whether it has ever seen a pitch. It's covered in [The Pile of Shame](/posts/the-pile-of-shame/). His own assessment now is that it's *"woefully behind"*, with only about a third of his painted teams on it. The hold-up isn't the website, it's making time for the photographs. Last time he was *"fanning on with Photoshop"* by hand. Next time he thinks most of that can be automated.
 
 ### Blood Bowl Roster Builder — December 2025
 
@@ -44,14 +32,7 @@ image:
 
 ![The Blood Bowl Roster Builder welcome screen, with a team picker and a note about the rulesets it supports, from the NAF World Cup to Blood Bowl Sevens](/assets/img/posts/a-list-of-things-i-made/roster-builder.jpg)
 
-> **[notes — rewrite]** React 19. Accurate team data, ruleset-aware budgets, skills,
-> star players, cloud saves, short share links, print-ready sheets. The big one, and
-> the one that taught you the hard lesson — people were complimenting it while the
-> bugs piled up and you couldn't tell whether the tests it had written for you were
-> any good. This is the "ceiling of understanding" project from
-> [Reflecting on progress so far](/posts/reflecting-on-progress-so-far/).
->
-> Worth saying what state it's in now, honestly. Last pushed 31 October 2026.
+The longest-running thing on the list, and the only one he still opens for himself without anyone asking. That's also the project behind the "ceiling of understanding" in [Reflecting on progress so far](/posts/reflecting-on-progress-so-far/): people complimenting it while the bugs piled up. It's *"kind of working"* now, he said, partly *"because other people are using it"*. He used it for a tournament in Poland and will use it again for the UK Team Challenge. It needs new rulesets as they come out, but otherwise he counts it as nearly done. The only bigger version he can imagine is a different thing altogether: a playable online Blood Bowl, something like [FUMBBL](https://fumbbl.com/), rather than a tool for building the rosters you'd play with.
 
 ### Stickman Runner — February 2026
 
@@ -59,15 +40,7 @@ image:
 
 ![A stickman character running across a synthwave-style perspective grid](/assets/img/posts/a-list-of-things-i-made/stickman-runner.jpg)
 
-> **[notes — rewrite]** Expo, React Native and Shopify Skia, with a small custom game
-> loop rather than an engine. Built with your eleven-year-old; the README still says
-> "readable code, playable milestones, phone-first". The post is
-> [Keeping on Running](/posts/keeping-on-running/).
->
-> The web build does run: it failed on the work Mac (Zscaler, it turns out), but on
-> 29 November it loaded fine to the "Get ready…" screen off the corporate network.
->
-> The image above is the one already in the May post, reused.
+The running game he built with his son, told in [Keeping on Running](/posts/keeping-on-running/). It was always an experiment, and he's prepared to call it finished. It still runs.
 
 ### Family Command Centre — June 2026
 
@@ -75,10 +48,7 @@ image:
 
 ![The Family Command Centre home screen, showing a care timeline, visits rota, medication checklist and shopping list for a fictional person called Jean](/assets/img/posts/a-list-of-things-i-made/family-command-centre.png)
 
-> **[notes — rewrite]** The neighbour one. Care timeline, log an interaction, what
-> matters to Jean, visits rota, medication checklist, shopping list. Built in about
-> two hours, seeded with mock data, no backend — identity is just a dropdown saying
-> who you are. Still the best idea, and the one with the real reason behind it.
+The shared care record that started with a neighbour, from the August post. A working prototype in about two hours, still running on dummy data. He thinks it has more potential than anything else here, and that it's stalled rather than abandoned. What he'd like it to become is *"a really useful app to look after family members. I think it's a gap."*
 
 ### The Ruins of Ethium — July 2026
 
@@ -86,71 +56,7 @@ image:
 
 ![The Ruins of Ethium site, a static novel styled like a Fighting Fantasy book with parchment pages and serif type](/assets/img/posts/a-list-of-things-i-made/ruins-of-ethium.jpg)
 
-> **[notes — rewrite]** Astro, styled after classic Fighting Fantasy books —
-> parchment, serif type, black-and-white plates. The published story of the family
-> campaign, written up after each session for the boys, parents and friends.
-
-### Design Help — September 2026
-
-[design-help](https://github.com/DEFRA/design-help) ·
-[design-help-backend](https://github.com/DEFRA/design-help-backend)
-
-> **[notes — rewrite]** An internal directory where the Defra design community finds
-> and offers support — profiles, availability, offers and requests, long-term helping,
-> line-manager and admin flags. Two services: a Hapi and Nunjucks frontend on GOV.UK
-> Frontend with sessions in Redis, and a Hapi and MongoDB API behind it on the Core
-> Delivery Platform. Built over three days, 22nd to 24th September. Both repos are
-> public on Defra's GitHub, though the service itself is internal-only.
->
-> This is the one on the list that is actually a product rather than a prototype —
-> SonarCloud badges, a real API surface, someone else's data in it. Worth saying what
-> that felt like after a year of building things only you would ever use.
->
-> **Screenshot needed** — it's internal, so this one has to come from you, and you may
-> want to blur the names.
-
-### Tuesday Night Arguing — October 2026
-
-[tuesday-night-arguing.netlify.app](https://tuesday-night-arguing.netlify.app)
-
-![Tuesday Night Arguing, a site telling one D&D campaign twice — once as Noct the dwarf bard and once as the man playing him](/assets/img/posts/a-list-of-things-i-made/tuesday-night-arguing.jpg)
-
-> **[notes — rewrite]** One campaign told twice by the same person: Noct, a dwarf
-> bard with a generous memory, and the man playing him on a Tuesday night over
-> Discord. The first person flips between them and so does the design. This is the
-> most *designed* thing on the list and probably deserves more than a line.
-
-### Pokémon board game — July 2026
-
-> **[notes — rewrite]** A physical board game plus a private digital playtest build —
-> rules documents, a rulebook build script, board, card and token artwork. The
-> hex-map Kanto adventure with gym badges. Fan project, not for sale, repo is private
-> so no link.
-
-### Hound Bound — October 2026
-
-> **[notes — rewrite]** A top-down JRPG about a dog looking for the stick its owner
-> threw, built in Godot 4 with GDScript. Newest thing on the list and the first one
-> that isn't a web app — worth a sentence on why you jumped engines.
-
-### Timegate — November 2026
-
-![Timegate in flight: a starfield with a pale planet rising below the crosshair, over a green-and-cyan cockpit display reading "Warp 2, 4th Millennium" and "Contact, out of range"](/assets/img/posts/a-list-of-things-i-made/timegate.jpg)
-
-> **[notes — rewrite]** A browser remaster-and-expansion of *Time-Gate* (John Hollis,
-> Quicksilva, 1982, ZX Spectrum 48K), TypeScript, sixty frames a second, with a
-> time-travel campaign built on the original's best and cruellest idea: your ship is
-> repaired by draining a planet's core, which destroys it. Elite is the benchmark for
-> how the combat should feel.
->
-> The numbers are the story: created 10 November, **119 commits by 24 November**.
-> That's the most intense two weeks on the whole list, and it's the newest. The README
-> has your own target for the look — a screenshot should sit beside an Elite Dangerous
-> reference without looking like a retro throwback — and says the Spectrum palette went
-> on 20 November. Worth saying why a game from 1982.
->
-> Private repo, no live URL. The screenshot is the game itself, run locally on
-> 29 November — the first sector, a few seconds in.
+The D&D campaign he runs for his son and his son's friends, written up after each session as a novel styled like an old Fighting Fantasy book. It matters for more than itself, because it became the template for the next one down.
 
 ### The Stones of Creation — November 2026
 
@@ -158,129 +64,106 @@ image:
 
 ![The Stones of Creation home page: five fantasy adventurers walking through a sunlit forest, under the line "Five heroes. Four lost Rocks. One mysterious old man."](/assets/img/posts/a-list-of-things-i-made/stones-of-creation.jpg)
 
-> **[notes — rewrite]** Your son's own D&D world and the material he runs it from, for
-> games with his friends, on the 2014 rules. There's a public player site and a
-> password-protected DM area, deployed on Netlify from GitHub. Created 20 November,
-> 44 commits by 23 November. Private repo, so no repo link.
->
-> The thing worth saying: [The Ruins of Ethium](#the-ruins-of-ethium--july-2026) is the
-> campaign *you* run for him. This is the one he runs. **Check the link above is the
-> right one** — I found it by matching the live page to the repo, not from you.
->
-> Use "my son" in the post, not his name.
+His son's own world, which his son runs. Because Ruins of Ethium already existed, *"the method became like the template."* The two of them sat down one evening, and two hours later there was a session plan, a website, character information and printouts, and his son was ready to run his first game. It used his son's own sketches and writing, transcribed. The ideas are almost all his son's. Claude suggested some of the bigger story arc, but *"it's his world and it's his island."* One session in, it's too early to say what the players make of the site. *"I think I'm more impressed with the site than he is. It's hard to tell."*
+
+### Tuesday Night Arguing — October 2026
+
+[tuesday-night-arguing.netlify.app](https://tuesday-night-arguing.netlify.app)
+
+![Tuesday Night Arguing, a site telling one D&D campaign twice — once as Noct the dwarf bard and once as the man playing him](/assets/img/posts/a-list-of-things-i-made/tuesday-night-arguing.jpg)
+
+His own Tuesday night group, over Discord. One of the players keeps the notes, and the notes kept getting interrupted, so the table joked that if he ever wrote it up as a book, the interruptions should be in it. That's the format: the story told like a book, broken up by the Discord chat from the real world. What's on the site now is placeholder. The real version is meant to be a proper collaboration with the friend who keeps the notes, with twoshedzz *"just there to support, really."*
 
 ### Time x Slash — November 2026
 
 ![The Time x Slash start screen: the game's title in big white letters, a cartoon girl holding a sword, and buttons for Slash, Dennis, Peanut & Willow and Teddy Barbe](/assets/img/posts/a-list-of-things-i-made/time-x-slash.jpg)
 
-> **[notes — rewrite]** A maths game for my daughter, and you said it means a lot to
-> you both — that's the line to build the entry around, in your words. A times-tables
-> game where answer bubbles fly across the screen and you swipe or tap the right one
-> to slash it, with four modes — Dream, Sunset, Believe and Moonlight — from the easy
-> tables up to all twelve. Created 11 November, 14 commits by 17 November. Private
-> repo, no live URL.
->
-> The README credits the game idea and design to her, and her original design page is
-> kept in the repo as a JPEG. So it isn't a game you made *for* her so much as one she
-> designed and you built. Use "my daughter" in the post, not her name.
->
-> Image questions for this entry are in the private notes.
+His daughter saw what he'd been making with her brother and wrote her own game on a sheet of paper. He photographed the page and gave it to Claude as the brief. The first pass *"did really well"*, a couple of nudges got it close to what she wanted, and the rest was refining, mostly how many points you get to spend on your avatar. It's a times-tables game where you slash the right answer as it flies past. The credits on the start screen go to her. His summary: *"she's learning maths in a game that she designed, and that's pretty ace."*
+
+### Hound Bound — October 2026
+
+A top-down JRPG about a dog looking for the stick its owner threw, in Godot, and the only thing on the list that isn't a web app. It's another one with his son, who wanted to make a JRPG and ended up art directing, *"which is sometimes tricky to understand the look that an 11-year-old is going for."* They got there by generating sample images and asking which one. He's honest about where it is: *"I can make a thing that looks like a JRPG, but is any good? … it's way off it at the moment. It's just like noodling around, but it's fun."* There's a thought of a Ruins of Ethium JRPG one day, once he understands what makes a good one.
+
+### Timegate — November 2026
+
+![Timegate in flight: a starfield with a pale planet rising below the crosshair, over a green-and-cyan cockpit display reading "Warp 2, 4th Millennium" and "Contact, out of range"](/assets/img/posts/a-list-of-things-i-made/timegate.jpg)
+
+A homage to *Time-Gate*, John Hollis's 1982 ZX Spectrum game: starfield flight that captured his imagination as a kid. He remembers showing it to a friend whose jaw dropped, and tried to find a modern equivalent for that reaction before giving up on the comparison: *"Maybe they're not comparable."* He started out wanting to make a Spectrum game and ended up with a modern version instead, which brought its own problem: *"the bar for modern, even arcade space combat games is so high."* The fun part has been making AI-enhanced 3D models and then flying into the game to zap them. It got 119 commits in its first two weeks. *"I'd like to get that one finished, or like playable, but balancing space combat is hard."*
+
+### Design Help — September 2026
+
+[design-help](https://github.com/DEFRA/design-help) ·
+[design-help-backend](https://github.com/DEFRA/design-help-backend)
+
+The work one, and the only thing on the list with other people's real data in it. It's a place for people in his team to keep their performance evidence, which meant it had to be properly secure. A colleague helped turn his prototype into a separate front end and back end, hosted on a Defra platform. His team have started putting their evidence in, and the plan is to use it properly through 2027, with goals and objectives added so line managers can use it with the people they manage. It's the one he sounded most straightforwardly excited about: *"Quite excited about that one."*
+
+### Pokémon board game — July 2026
+
+A physical board game, plus a digital build to playtest it, that he and his son started on paper back in lockdown. It's on hiatus, and the reason is pleasingly mundane: he needed its database slot for the Secret Santa app. He knows it can never be sold, because of the Pokémon rights. That was never the point. *"I kind of wanted to make a physical game, like a thing that I made, even just for me. Not like put it into production, just like I've made a board game. I'll get around to that maybe."*
 
 ### The Blood Bowl figure — August 2026
 
 ![Side by side: AI-generated reference art of an armoured elf blitzer holding a football, next to the unpainted resin figure 3D printed from that same concept](/assets/img/posts/2026-08-06-i-dont-know-who-im-talking-to/blitzer-before-after.jpg)
 
-> **[notes — rewrite]** Not a repo and not software, but it belongs on the list: a
-> generated reference image, through an image-to-3D pipeline, onto the resin printer
-> and into your hand. Already told in
-> [I Don't Know Who I'm Talking To](/posts/i-dont-know-who-im-talking-to/) — here it
-> just needs a line and the picture.
+Not software, but it belongs here. A generated reference image, through an image-to-3D tool, onto the resin printer and into his hand. The whole story is in [I Don't Know Who I'm Talking To](/posts/i-dont-know-who-im-talking-to/).
 
 ## Quick things
 
-> **[notes — rewrite]** Intro line for this section: these are the afternoon ones.
-> Some were experiments, some were scratching an itch, most stopped the moment the
-> question was answered. That's the pattern worth naming.
->
-> **Your call:** five of these are Defra work rather than hobby — River Status,
-> Content Finder, the Outcomes Framework, the RPA guidance hub and Flood Risk.
-> Decide whether work prototypes belong in a personal inventory at all, and whether
-> to link the repos.
+The afternoon ones. Most of them stopped the moment the question they were asking had been answered.
 
 - **Brownie Points** *(January 2026)* — a shared ledger for couples trading tasks and
   favours for points, "to re-establish equality" per the README.
   [Repo](https://github.com/Twoshedzz/BrowniePoints)
 - **Flood Risk Profile** *(February 2026)* — a spec rather than an app: helping
-  homeowners understand flood risk today and in 10, 20 and 50 years, built around
-  clarity, trust and explainability. Docs only, no code. Private repo.
+  homeowners understand flood risk today and in 10, 20 and 50 years. Docs only, no code.
 - **River Status Dashboard** *(February 2026)* — Environment Agency level and flow
-  readings turned into a green/amber/red status for boaters and paddleboarders, with
-  trend arrows and a Leaflet map of colour-coded river geometry. Looks like the
-  hackathon one — "a government-like service" in about three hours — from
-  [I Don't Know Who I'm Talking To](/posts/i-dont-know-who-im-talking-to/).
-  [Repo](https://github.com/Twoshedzz/waterways)
-- **Ruins of Ethium adventure runner** *(March 2026)* — the app where everyone gets to
-  play because the engine owns encounters, combat state and DM narration. "AI
-  suggests, engine decides, state persists."
-  [Repo](https://github.com/Twoshedzz/DnDgame)
-- **GOV.UK Content Finder** *(March 2026)* — Next.js app turning a plain-English
-  research prompt into GOV.UK Search API queries, merged and deduplicated.
-  [Repo](https://github.com/Twoshedzz/Content-Finder)
+  readings turned into a green, amber or red status for boaters and paddleboarders, on a
+  map. [Repo](https://github.com/Twoshedzz/waterways)
+- **Ruins of Ethium adventure runner** *(March 2026)* — an attempt at a game where
+  everyone gets to play because the engine, not the DM, owns the combat. "AI suggests,
+  engine decides, state persists." [Repo](https://github.com/Twoshedzz/DnDgame)
+- **GOV.UK Content Finder** *(March 2026)* — turns a plain-English research question into
+  GOV.UK search queries. [Repo](https://github.com/Twoshedzz/Content-Finder)
 - **Defra Outcomes Framework** *(April 2026)* — an accessible version of a policy
-  document, explicitly an experiment in how fast Cursor could do it from minimal
-  prompts. [Repo](https://github.com/Twoshedzz/Defra-outcomes)
-- **Board game recommender** *(June 2026)* — GOV.UK Prototype Kit, asks a few
-  questions, recommends board games.
-  [Repo](https://github.com/Twoshedzz/board-game-recommender-prototype)
-- **Orkshire** *(June 2026)* — a redesign prototype for yorkbloodbowl.com, with a
-  scraper mirroring the old site for reference.
+  document, mostly a test of how fast it could be done.
+  [Repo](https://github.com/Twoshedzz/Defra-outcomes)
+- **Board game recommender** *(June 2026)* — asks a few questions, recommends board
+  games. [Repo](https://github.com/Twoshedzz/board-game-recommender-prototype)
+- **Orkshire** *(June 2026)* — a redesign prototype for the York Blood Bowl league's site.
   [Repo](https://github.com/Twoshedzz/Orkshire)
-- **Train Platform Finder** *(July 2026)* — mobile-first, accessible, works out your
-  likely platform before the departure board commits to one.
-  [Repo](https://github.com/Twoshedzz/Train-Preditor)
-- **RPA AI guidance hub** *(September 2026)* — GOV.UK Prototype Kit on the Core
-  Delivery Platform. [Repo](https://github.com/Twoshedzz/rpa-ai-guidance-hub-prototype)
-- **Design assessment odds and ends** *(September 2026)* — the `assistant` folder: a design
-  assessor checklist as HTML and PDF, a discovery workshop pack, a post-it wall
-  spreadsheet, notes on a future DDTS structure.
-  > **[notes — rewrite]** This is a working folder rather than a built thing, so it
-  > may not belong on the list at all. Your call — I've put it here because you said
-  > to, but cut it if it's just where you keep documents.
-- **Household admin** *(September 2026)* — the `Home` folder: house, finances, travel, a tree,
-  paperwork. Using the same tools on the boring stuff.
-  > **[notes — rewrite]** Keep this to one vague line or drop it.
-- **Design Team Timeline** *(October 2026)* — a timeline of the Defra design team.
-  Two HTML pages. [Live](https://petesmithdesign.com/design-team-story/)
-- **Secret Santa** *(November 2026)* — the family does Secret Santa so everyone buys
-  one good present for one person, and the hard part was always organising the
-  secret. One person sets up a draw with a setup code, and the app handles the rest.
-  Nineteen commits in a week. Live at
-  [santa.petesmithdesign.com](https://santa.petesmithdesign.com). Private repo.
-  > **[notes — rewrite]** There's a comedy line for this one; see the private notes.
+- **Train Platform Finder** *(July 2026)* — works out your likely platform before the
+  departure board commits to one. [Repo](https://github.com/Twoshedzz/Train-Preditor)
+- **RPA AI guidance hub** *(September 2026)* — a GOV.UK prototype.
+  [Repo](https://github.com/Twoshedzz/rpa-ai-guidance-hub-prototype)
+- **Design Team Timeline** *(October 2026)* — the history of the Defra design team, drawn
+  as a tube map. [Live](https://petesmithdesign.com/design-team-story/)
+- **Secret Santa** *(November 2026)* — one good present each instead of a pile of small
+  ones, with the draw done by the app instead of a person. Live at
+  [santa.petesmithdesign.com](https://santa.petesmithdesign.com). In his words, typed
+  rather than dictated: *"it;s the only AI tool I;ve made that put someone out of a job -
+  my mam's friend who every year did the family secret santa via email."*
 
-## And?
-
-> **[notes — rewrite]** Closing. Don't summarise the list — you've just written it.
-> The honest observations available to you, pick whichever is true:
->
-> - Twenty-odd projects in sixteen months, and the ones you still open are the two
->   with other people in them (the campaign sites and the care record).
-> - Almost none of it is finished. Several are one broken deploy away from gone.
-> - The gap between "there's a real problem here" and "here's a thing to look at"
->   is now about two hours, and you still haven't decided whether that's good.
->
-> Let it stop rather than conclude.
+That's the list, as of the end of November 2026. Thirteen main ones, a dozen quick ones, about seventeen months. What he thinks it adds up to is in [Never Hit the Ceiling](/posts/never-hit-the-ceiling/).
 
 ---
 
-> **[notes — rewrite]** **Before publishing, delete this block and every other
-> `[notes — rewrite]` marker.**
+> **[notes — rewrite]** **Before publishing, delete this block.** Open questions for
+> twoshedzz, from the write-up:
 >
-> Still to do:
-> 1. Rewrite every blurb in your own words.
-> 2. One screenshot left: Design Help (internal, so it has to come from you, and blur
->    the names). The rest were captured on 29 November.
-> 3. Decide whether the five Defra prototypes stay in.
-> 4. A proper cover image. The front matter currently points at the Ruins of Ethium
->    screenshot as a placeholder. A contact sheet of screenshots, like the August
->    post's 3×3 grid, would suit this one better — that one you made yourself.
+> 1. Read every quote: they're from the dictation, lightly trimmed (a "…" marks a cut).
+>    Fix anything the transcription got wrong.
+> 2. FUMBBL — is that what "Fumble" meant? And which tournament in Poland?
+> 3. Stones of Creation: is stones-of-creation.netlify.app the right link?
+> 4. The five Defra prototypes are still in Quick things (River Status, Content Finder,
+>    Outcomes Framework, RPA hub, Flood Risk). Keep them?
+> 5. I dropped two Quick things: the design assessment folder and household admin. Say if
+>    you want either back.
+> 6. Design Help: one screenshot still needed, from you, with names blurred. Or leave it
+>    without one.
+> 7. A proper cover image. The Ruins of Ethium screenshot is a placeholder; a contact sheet
+>    like the August post's would suit this one.
+> 8. Two checks, in the private notes: Time x Slash (your daughter's OK) and Secret
+>    Santa (your mam's friend's OK with the joke).
+> 9. Publish this one first, or on the same day as *Never Hit the Ceiling*: each links to
+>    the other.
+{: .prompt-warning }
