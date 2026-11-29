@@ -28,6 +28,8 @@ fix his prose on the way past.
 - [ ] Internal `/posts/<slug>/` links match real published slugs.
 - [ ] External links are not obviously dead.
 - [ ] `pin: false` unless he's asked otherwise.
+- [ ] No `[notes — rewrite]` markers or scaffolding blocks left anywhere in the
+      file. A draft Claude scaffolded is not finished until every one is gone.
 - [ ] His `;`-for-`'` typos are still intact. Do not tidy them on the way out.
 
 ## 2. Move the files
