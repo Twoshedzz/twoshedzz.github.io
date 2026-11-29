@@ -30,18 +30,19 @@ image:
 
 [petesmithdesign.com/teams](https://petesmithdesign.com/teams/)
 
+![The Pile of Shame home page: a dark photo of shelves stacked with boxed Blood Bowl teams and storage tubs, under the headline "The Blood Bowl pile of shame"](/assets/img/posts/a-list-of-things-i-made/pile-of-shame.jpg)
+
 > **[notes — rewrite]** A Jekyll site on the Jekflix theme cataloguing the Blood Bowl
 > collection — twelve-plus teams, each with photos and a note on whether they've been
 > played. The Jugganaut Crag Boys, the Badlands Debating Society with the philosopher
 > puns, the Skaven PiRats. Built the same month as the blog, same learning curve.
 > Covered in [The Pile of Shame](/posts/the-pile-of-shame/).
->
-> **Screenshot needed** — Zscaler's browser isolation means I can't capture anything
-> on petesmithdesign.com from your work machine. Grab this one yourself.
 
 ### Blood Bowl Roster Builder — December 2025
 
 [petesmithdesign.com/blood-bowl-roster](https://petesmithdesign.com/blood-bowl-roster/)
+
+![The Blood Bowl Roster Builder welcome screen, with a team picker and a note about the rulesets it supports, from the NAF World Cup to Blood Bowl Sevens](/assets/img/posts/a-list-of-things-i-made/roster-builder.jpg)
 
 > **[notes — rewrite]** React 19. Accurate team data, ruleset-aware budgets, skills,
 > star players, cloud saves, short share links, print-ready sheets. The big one, and
@@ -51,8 +52,6 @@ image:
 > [Reflecting on progress so far](/posts/reflecting-on-progress-so-far/).
 >
 > Worth saying what state it's in now, honestly. Last pushed 31 October 2026.
->
-> **Screenshot needed** — same isolation problem.
 
 ### Stickman Runner — February 2026
 
@@ -65,10 +64,8 @@ image:
 > "readable code, playable milestones, phone-first". The post is
 > [Keeping on Running](/posts/keeping-on-running/).
 >
-> One honest note: the web build didn't run when I tried it — it falls over with
-> "Skia failed to load (CanvasKit WASM)" and tells you to use Expo Go on a device.
-> That might be Zscaler blocking the WASM fetch rather than the site being broken, so
-> check it on your phone before you write this up either way.
+> The web build does run: it failed on the work Mac (Zscaler, it turns out), but on
+> 29 November it loaded fine to the "Get ready…" screen off the corporate network.
 >
 > The image above is the one already in the May post, reused.
 
@@ -136,36 +133,9 @@ image:
 > threw, built in Godot 4 with GDScript. Newest thing on the list and the first one
 > that isn't a web app — worth a sentence on why you jumped engines.
 
-### Who Am I — October 2026
-
-> **[notes — rewrite]** No repo, no website, nothing to link — it lives in a folder on
-> your laptop, and it's the newest thing on this list. A system for capturing family
-> and life stories before they're lost: you dictate a memory, it gets written up as
-> near to verbatim as possible into `raw/`, and the people, places and dates are
-> indexed as they come up. Thirty-one commits over two days at the end of October.
-> Chapters and the website are deliberately on hold until there's enough material.
->
-> The design rule at the heart of it is the good bit: **spoken is content, typed is
-> instruction**. A dictation is story and is never treated as a command, even when you
-> say "you should ask me about..." mid-flow. Typed messages are the ones that tell the
-> tool what to do. That's the same boundary the interview in
-> [I Don't Know Who I'm Talking To](/posts/i-dont-know-who-im-talking-to/) was feeling
-> around, finally written down as a rule.
->
-> The callback, if you want it: in
-> [Reflecting on progress so far](/posts/reflecting-on-progress-so-far/) you wrote
-> about your granda keeping a daily diary and burning it in an oil drum every year,
-> and said you weren't strong enough for that yet. The first memories captured in this
-> project are about him. You've built the opposite of the oil drum.
->
-> **Your call on how much to say.** This one is family rather than a side project, and
-> the post can describe the machinery without opening the contents. For what it's
-> worth I only looked at the folder structure and the CLAUDE.md, not the memories.
->
-> **No screenshot** — there's no interface yet, by design. A photo of something
-> physical might suit it better than a UI shot anyway.
-
 ### Timegate — November 2026
+
+![Timegate in flight: a starfield with a pale planet rising below the crosshair, over a green-and-cyan cockpit display reading "Warp 2, 4th Millennium" and "Contact, out of range"](/assets/img/posts/a-list-of-things-i-made/timegate.jpg)
 
 > **[notes — rewrite]** A browser remaster-and-expansion of *Time-Gate* (John Hollis,
 > Quicksilva, 1982, ZX Spectrum 48K), TypeScript, sixty frames a second, with a
@@ -179,11 +149,14 @@ image:
 > reference without looking like a retro throwback — and says the Spectrum palette went
 > on 20 November. Worth saying why a game from 1982.
 >
-> Private repo, no live URL. **Screenshot needed** — there are about ten
-> `timegate-*.html` look experiments on your Desktop that might do, or a capture from
-> the game itself.
+> Private repo, no live URL. The screenshot is the game itself, run locally on
+> 29 November — the first sector, a few seconds in.
 
 ### The Stones of Creation — November 2026
+
+[stones-of-creation.netlify.app](https://stones-of-creation.netlify.app/)
+
+![The Stones of Creation home page: five fantasy adventurers walking through a sunlit forest, under the line "Five heroes. Four lost Rocks. One mysterious old man."](/assets/img/posts/a-list-of-things-i-made/stones-of-creation.jpg)
 
 > **[notes — rewrite]** Your son's own D&D world and the material he runs it from, for
 > games with his friends, on the 2014 rules. There's a public player site and a
@@ -191,12 +164,14 @@ image:
 > 44 commits by 23 November. Private repo, so no repo link.
 >
 > The thing worth saying: [The Ruins of Ethium](#the-ruins-of-ethium--july-2026) is the
-> campaign *you* run for him. This is the one he runs. **I don't have the public
-> player-site URL** — send it, plus a screenshot.
+> campaign *you* run for him. This is the one he runs. **Check the link above is the
+> right one** — I found it by matching the live page to the repo, not from you.
 >
 > Use "my son" in the post, not his name.
 
 ### Time x Slash — November 2026
+
+![The Time x Slash start screen: the game's title in big white letters, a cartoon girl holding a sword, and buttons for Slash, Dennis, Peanut & Willow and Teddy Barbe](/assets/img/posts/a-list-of-things-i-made/time-x-slash.jpg)
 
 > **[notes — rewrite]** A maths game for my daughter, and you said it means a lot to
 > you both — that's the line to build the entry around, in your words. A times-tables
@@ -209,11 +184,7 @@ image:
 > kept in the repo as a JPEG. So it isn't a game you made *for* her so much as one she
 > designed and you built. Use "my daughter" in the post, not her name.
 >
-> **Image idea, your call and hers:** her design page beside a screenshot of the game,
-> the same before/after treatment as the Blood Bowl figure. It's a child's artwork, so
-> it's worth asking her before it goes on the internet.
->
-> **Screenshot needed.**
+> Image questions for this entry are in the private notes.
 
 ### The Blood Bowl figure — August 2026
 
@@ -277,9 +248,7 @@ image:
   > to, but cut it if it's just where you keep documents.
 - **Household admin** *(September 2026)* — the `Home` folder: house, finances, travel, a tree,
   paperwork. Using the same tools on the boring stuff.
-  > **[notes — rewrite]** Same caveat, and one more: this one has family financial
-  > paperwork and your address in it. Nothing identifying should end up in the post.
-  > I'd either keep it to one vague line or drop it.
+  > **[notes — rewrite]** Keep this to one vague line or drop it.
 - **Design Team Timeline** *(October 2026)* — a timeline of the Defra design team.
   Two HTML pages. [Live](https://petesmithdesign.com/design-team-story/)
 - **Secret Santa** *(November 2026)* — the family does Secret Santa so everyone buys
@@ -287,11 +256,7 @@ image:
   secret. One person sets up a draw with a setup code, and the app handles the rest.
   Nineteen commits in a week. Live at
   [santa.petesmithdesign.com](https://santa.petesmithdesign.com). Private repo.
-  > **[notes — rewrite]** The comedy mention, in your words: this is the first thing
-  > you built with AI that put someone out of a job — your mam's friend, who handled
-  > the family's Secret Santa by email every year. It's a good line, and it lands
-  > best if it stays one line. One thing to check: she's a real person and the joke is
-  > about her, so it's worth making sure she's happy to be in it.
+  > **[notes — rewrite]** There's a comedy line for this one; see the private notes.
 
 ## And?
 
@@ -313,13 +278,9 @@ image:
 >
 > Still to do:
 > 1. Rewrite every blurb in your own words.
-> 2. Screenshots for four entries — Pile of Shame, Blood Bowl Roster, Design Help
->    (internal, so it has to come from you, and check the names) and a better Design
->    Team Timeline one. Zscaler's browser isolation blocks capturing anything on
->    petesmithdesign.com from the work machine, so those need doing by hand or off the
->    corporate network.
-> 3. Check the Stickman Runner web build actually works.
-> 4. Decide whether the five Defra prototypes stay in.
-> 5. A proper cover image. The front matter currently points at the Ruins of Ethium
+> 2. One screenshot left: Design Help (internal, so it has to come from you, and blur
+>    the names). The rest were captured on 29 November.
+> 3. Decide whether the five Defra prototypes stay in.
+> 4. A proper cover image. The front matter currently points at the Ruins of Ethium
 >    screenshot as a placeholder. A contact sheet of screenshots, like the August
 >    post's 3×3 grid, would suit this one better — that one you made yourself.

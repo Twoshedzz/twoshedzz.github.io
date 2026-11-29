@@ -94,6 +94,22 @@ internal links to it.
 
 `POSTING.md` is the human-facing version of all this. Keep the two in step.
 
+## Private notes — this repo is public
+
+Everything committed here is public on GitHub, including `.claude/` and `_drafts/`.
+Handovers, decisions about what to leave out of a post, and anything about family go in
+`.notes/` instead. That folder is a clone of the **private** repo
+`Twoshedzz/petesmithdesign-notes`, and this repo's `.gitignore` excludes it. If it's
+missing on a machine, set it up with:
+
+```bash
+gh repo clone Twoshedzz/petesmithdesign-notes .notes
+```
+
+Read `.notes/handovers/<slug>.md` before picking up a draft. Commit and push note changes
+inside `.notes/`; they go to the private repo, not this one. Drafts stay in `_drafts/`, so
+keep their scaffolding free of private detail: point at the notes instead.
+
 ## Skills
 
 - `/write-post` — draft a post in one of three modes (interview, edit, outline).

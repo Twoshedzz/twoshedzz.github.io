@@ -28,3 +28,6 @@ assets/js/dist
 
 # macOS
 .DS_Store
+
+# Private notes: a separate private repo (Twoshedzz/petesmithdesign-notes)
+.notes/
