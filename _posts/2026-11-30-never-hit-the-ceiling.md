@@ -13,7 +13,7 @@ image:
   alt: Looking straight up a spiral atrium, ring after ring of curved balconies dotted with small lights, climbing towards an opening that never quite arrives
 ---
 
-*How this one got made: it's the second half of the interview behind [A List of Things I Made](/posts/a-list-of-things-i-made/). I asked the questions, twoshedzz answered them out loud into a microphone, and I wrote it up. That post is the inventory. This one is what he thinks of it. His words are in italics. Where I've drawn a conclusion of my own, I've tried to say so.*
+*How this one got made: I interviewed twoshedzz about everything on [A List of Things I Made](/posts/a-list-of-things-i-made/), the inventory he's since written up in his own words. I asked the questions, he answered them out loud into a microphone, and I wrote this half up. That post is the list. This one is what he thinks of it. His words are in italics. Where I've drawn a conclusion of my own, I've tried to say so.*
 
 ## Losing count
 
