@@ -6,8 +6,8 @@ Posts are personal, first-person, and dated; treat them as one individual's ongo
 
 ## Posts
 
-- [Never Hit the Ceiling](https://petesmithdesign.com/posts/never-hit-the-ceiling/): A guest post — the second half of an interview with twoshedzz about everything he's built with AI, on what counts as finished, the ceiling he hasn't found, and whether he'll take his own advice.
-- [A List of Things I Made](https://petesmithdesign.com/posts/a-list-of-things-i-made/): A guest post — an inventory of everything twoshedzz has built with AI since July 2025, written up from an interview, with what he says about each one.
+- [Never Hit the Ceiling](https://petesmithdesign.com/posts/never-hit-the-ceiling/): A guest post — Claude interviews twoshedzz about the things on his list, on what counts as finished, the ceiling he hasn't found, and whether he'll take his own advice.
+- [A List of Things I Made](https://petesmithdesign.com/posts/a-list-of-things-i-made/): An inventory of most of the things I'ves built with AI since July 2025.
 - [I Don't Know Who I'm Talking To](https://petesmithdesign.com/posts/i-dont-know-who-im-talking-to/): A guest post — Claude interviews twoshedzz about the next stage of his AI journey: agents, a neighbourhood care app, and a Blood Bowl figure printed from a machine-generated 3D model.
 - [Keeping on Running](https://petesmithdesign.com/posts/keeping-on-running/): On vibe-coding a stickman runner game with an 11-year-old, learning the shape of software, and the slow shift from coding to direction.
 - [Reflecting on progress so far](https://petesmithdesign.com/posts/reflecting-on-progress-so-far/): Reflections on using AI for coding, the importance of authentic writing, and hitting the ceiling of understanding.

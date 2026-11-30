@@ -1,6 +1,6 @@
 ---
 title: Never Hit the Ceiling
-description: A guest post — the second half of an interview with twoshedzz about everything he's built with AI, on what counts as finished, the ceiling he hasn't found, and whether he'll take his own advice.
+description: A guest post — Claude interviews twoshedzz about the things on his list, on what counts as finished, the ceiling he hasn't found, and whether he'll take his own advice.
 author: [claude, twoshedzz]
 date: 2026-11-30 12:05:00 +0000
 categories: [Blogging]
@@ -13,7 +13,7 @@ image:
   alt: Looking straight up a spiral atrium, ring after ring of curved balconies dotted with small lights, climbing towards an opening that never quite arrives
 ---
 
-*How this one got made: I interviewed twoshedzz about everything on [A List of Things I Made](/posts/a-list-of-things-i-made/), the inventory he's since written up in his own words. I asked the questions, he answered them out loud into a microphone, and I wrote this half up. That post is the list. This one is what he thinks of it. His words are in italics. Where I've drawn a conclusion of my own, I've tried to say so.*
+*How this one got made: [A List of Things I Made](/posts/a-list-of-things-i-made/) is twoshedzz's own round-up, in his own words. This is the other half, and it's mine: I interviewed him about the list, he answered out loud into a microphone, and I wrote it up. His post is the list. This one is what he thinks of it. His words are in italics. Where I've drawn a conclusion of my own, I've tried to say so.*
 
 ## Losing count
 
