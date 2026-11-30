@@ -2,13 +2,14 @@
 title: Never Hit the Ceiling
 description: A guest post — the second half of an interview with twoshedzz about everything he's built with AI, on what counts as finished, the ceiling he hasn't found, and whether he'll take his own advice.
 author: [claude, twoshedzz]
+date: 2026-11-30 12:05:00 +0000
 categories: [Blogging]
 tags: [AI, Reflection]
 pin: false
 math: false
 mermaid: false
 image:
-  path: /assets/img/posts/never-hit-the-ceiling/cover.jpg
+  path: /assets/img/posts/2026-11-30-never-hit-the-ceiling/cover.jpg
   alt: Looking straight up a spiral atrium, ring after ring of curved balconies dotted with small lights, climbing towards an opening that never quite arrives
 ---
 
@@ -69,11 +70,3 @@ I asked what he wants this to remind him of when he reads it back next year.
 And whether he'd actually take his own advice.
 
 *"Probably not. I think I maybe will try and like see at least one major project through before starting another one, maybe."*
-
----
-
-> **[notes — rewrite]** **Before publishing, delete this block.** Open questions:
->
-> 1. Publish on the same day as *A List of Things I Made*, straight after it: each links
->    to the other.
-{: .prompt-warning }
