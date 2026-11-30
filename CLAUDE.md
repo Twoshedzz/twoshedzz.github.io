@@ -88,9 +88,12 @@ image:
 ---
 ```
 
-Permalinks come from the **title**, slugified (`/posts/<title>/`) — the filename only
-sets the date and sort order. Changing a published title breaks its URL and any
-internal links to it.
+Permalinks come from the **filename**, not the title: `_config.yml` sets
+`permalink: /posts/:title/`, and Jekyll fills `:title` from the filename with the date
+prefix removed (`_posts/2025-12-19-back-on-the-ai-wagon.md` →
+`/posts/back-on-the-ai-wagon/`, even though its title says "(again)"). A `slug:` in the
+front matter would override that. So the title can change freely; **renaming a published
+post's file** is what breaks its URL and any internal links to it.
 
 `POSTING.md` is the human-facing version of all this. Keep the two in step.
 

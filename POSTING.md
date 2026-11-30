@@ -111,8 +111,10 @@ voice and attribution rules they follow:
 
 ## Tips
 
-- Permalinks come from the post **title** (slugified) per `_config.yml`, e.g.
-  `/posts/my-next-post/`. The filename is just for sorting/dating.
+- Permalinks come from the **filename** (minus the date), per `_config.yml`'s
+  `/posts/:title/`: `_posts/2026-11-30-my-next-post.md` becomes `/posts/my-next-post/`,
+  whatever the post's title says. Retitling a post is safe; renaming a published
+  post's file breaks its URL.
 - Keep cover images reasonably sized (Chirpy will display them full width).
   The existing `coastal-reflection.jpg` is ~640 KB, which is a good upper bound.
 - For wide screenshots, a 16:9 or 3:2 cover image looks best in the post card.

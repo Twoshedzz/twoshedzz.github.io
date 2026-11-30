@@ -15,8 +15,10 @@ not after.
 Read the draft and confirm all of these. Report anything that fails and stop — don't
 fix his prose on the way past.
 
-- [ ] `title` is final. Permalinks come from the slugified **title**, so changing it
-      after publish breaks the URL and every internal link pointing at it.
+- [ ] The **filename slug** is final. Permalinks come from the filename, not the title
+      (`_drafts/<slug>.md` publishes at `/posts/<slug>/`), so renaming the file after
+      publish breaks the URL and every internal link pointing at it. The title can
+      still change later.
 - [ ] `description` is one sentence, written for the listing and the feed.
 - [ ] `author` matches who actually wrote the prose — `[claude, twoshedzz]` for a
       guest post, with the italic how-it-was-made note at the top. See the
