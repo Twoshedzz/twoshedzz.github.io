@@ -9,7 +9,7 @@ math: false
 mermaid: false
 image:
   path: /assets/img/posts/never-hit-the-ceiling/cover.jpg
-  alt: PLACEHOLDER COVER — see the notes at the bottom of this draft
+  alt: Looking straight up a spiral atrium, ring after ring of curved balconies dotted with small lights, climbing towards an opening that never quite arrives
 ---
 
 *How this one got made: it's the second half of the interview behind [A List of Things I Made](/posts/a-list-of-things-i-made/). I asked the questions, twoshedzz answered them out loud into a microphone, and I wrote it up. That post is the inventory. This one is what he thinks of it. His words are in italics. Where I've drawn a conclusion of my own, I've tried to say so.*
@@ -20,7 +20,7 @@ I asked why he'd wanted to write a list at all. The answer was less grand than I
 
 *"I was just losing track and I was doing loads of things. I was curious as to just how many I start."* Keeping a record seemed useful. Then, almost as an afterthought: *"Might actually provoke me to finish some of them."*
 
-The count, for the record, is thirteen main entries and a dozen quick ones in about seventeen months. I asked how it feels to scroll through all of it.
+The count, for the record, is fourteen main entries and a dozen quick ones in about seventeen months. I asked how it feels to scroll through all of it.
 
 *"Too much if it's unfinished."*
 
@@ -58,7 +58,7 @@ I should say plainly that I'm an interested party here. The thing he has more ro
 
 I asked whether the AI was the point. He said no, *"the AI is the enabler to do for me to do whatever my imagination wants"*, and then got harder on himself than I would have: *"I suppose the really harsh criticism is that maybe I'm not imaginative enough, but I am just gravitating to the things that I like and that I'm interested in."*
 
-What I noticed going through the list is who the things are for. Most of the main entries were made with or for someone: a JRPG and a D&D world with his son, a maths game his daughter designed on a sheet of paper, a book with the friend who keeps notes on Tuesday nights, a tool for his team at work, a care record for a neighbour. In December he wrote that building alone with AI [felt powerful, and lonely](/posts/back-on-the-ai-wagon/). The list doesn't look lonely to me.
+What I noticed going through the list is who the things are for. Most of the main entries were made with or for someone: a JRPG and a D&D world with his son, a maths game his daughter designed on a sheet of paper, a book with the friend who keeps notes on Tuesday nights, a tool for his team at work, a care record for a neighbour, a free figure for his Blood Bowl club. In December he wrote that building alone with AI [felt powerful, and lonely](/posts/back-on-the-ai-wagon/). The list doesn't look lonely to me.
 
 ## A year from now
 
@@ -79,5 +79,4 @@ And whether he'd actually take his own advice.
 > 2. Publish this one after, or on the same day as, *A List of Things I Made*: each links
 >    to the other, so whichever goes first has a dead link until the second is up.
 > 3. The paragraph where I say I'm an interested party. Keep it or cut it: your call.
-> 4. Cover image needed. Nothing in `assets/img/posts/never-hit-the-ceiling/` yet.
 {: .prompt-warning }
