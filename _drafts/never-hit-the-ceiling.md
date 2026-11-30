@@ -74,9 +74,6 @@ And whether he'd actually take his own advice.
 
 > **[notes — rewrite]** **Before publishing, delete this block.** Open questions:
 >
-> 1. Title. "Never Hit the Ceiling" is mine, from your line. Change it freely: the URL
->    comes from the filename (`never-hit-the-ceiling`), not the title.
-> 2. Publish this one after, or on the same day as, *A List of Things I Made*: each links
->    to the other, so whichever goes first has a dead link until the second is up.
-> 3. The paragraph where I say I'm an interested party. Keep it or cut it: your call.
+> 1. Publish on the same day as *A List of Things I Made*, straight after it: each links
+>    to the other.
 {: .prompt-warning }

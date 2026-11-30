@@ -32,7 +32,7 @@ The first one, built the same month as this blog: a catalogue of his Blood Bowl 
 
 ![The Blood Bowl Roster Builder on desktop and phone: the welcome screen with its team picker, and the phone view with ruleset choices and a Start drafting button](/assets/img/posts/a-list-of-things-i-made/roster-builder.jpg)
 
-The longest-running thing on the list, and the only one he still opens for himself without anyone asking. That's also the project behind the "ceiling of understanding" in [Reflecting on progress so far](/posts/reflecting-on-progress-so-far/): people complimenting it while the bugs piled up. It's *"kind of working"* now, he said, partly *"because other people are using it"*. He used it for a tournament in Poland and will use it again for the UK Team Challenge. It needs new rulesets as they come out, but otherwise he counts it as nearly done. The only bigger version he can imagine is a different thing altogether: a playable online Blood Bowl, something like [FUMBBL](https://fumbbl.com/), rather than a tool for building the rosters you'd play with.
+The longest-running thing on the list, and the only one he still opens for himself without anyone asking. That's also the project behind the "ceiling of understanding" in [Reflecting on progress so far](/posts/reflecting-on-progress-so-far/): people complimenting it while the bugs piled up. It's *"kind of working"* now, he said, partly *"because other people are using it"*. He used it for EuroBowl in Poland and will use it again for the UK Team Challenge. It needs new rulesets as they come out, but otherwise he counts it as nearly done. The only bigger version he can imagine is a different thing altogether: a playable online Blood Bowl, something like [FUMBBL](https://fumbbl.com/), rather than a tool for building the rosters you'd play with.
 
 ### Stickman Runner — February 2026
 
@@ -90,6 +90,8 @@ A top-down JRPG about a dog looking for the stick its owner threw, built in Godo
 
 ### Timegate — November 2026
 
+[timegate2.netlify.app](https://timegate2.netlify.app/)
+
 ![Timegate in flight: a purple enemy ship and a pale planet beyond the crosshair, over a green-and-cyan cockpit display reading "Warp 2, 4th Millennium" and "Contact, out of range"](/assets/img/posts/a-list-of-things-i-made/timegate.jpg)
 
 A homage to *Time-Gate*, John Hollis's 1982 ZX Spectrum game: starfield flight that captured his imagination as a kid. He remembers showing it to a friend whose jaw dropped, and tried to find a modern equivalent for that reaction before giving up on the comparison: *"Maybe they're not comparable."* He started out wanting to make a Spectrum game and ended up with a modern version instead, which brought its own problem: *"the bar for modern, even arcade space combat games is so high."* The fun part has been making AI-enhanced 3D models and then flying into the game to zap them. It got 119 commits in its first two weeks. *"I'd like to get that one finished, or like playable, but balancing space combat is hard."*
@@ -123,7 +125,7 @@ Not software, but it belongs here. A generated reference image, through an image
 
 ![The Twoshedzz Minis page on desktop and phone: a painted orc coach in a pink shirt and flat cap, pointing from the touchline, next to its description and a Download STL button](/assets/img/posts/a-list-of-things-i-made/fantasy-football-minis.jpg)
 
-The figure's sequel, and the one where other people took over. He printed a figure to give out at his Blood Bowl club: an orc coach in a flat cap, based on the club's logo. A club member, Martin Rowntree, painted it and posted it on Facebook, and people started asking for it. So he *"knocked up a page to distribute the STL"*: a free download, ready to print at club size, with the credit to Martin for the logo and the paint job. More to come, the page says.
+The figure's sequel, and the one where other people took over. He printed a figure to give out at his Blood Bowl club: an orc coach in a flat cap, based on the club's logo. A club member painted it and posted it on Facebook, and people started asking for it. So he *"knocked up a page to distribute the STL"*: a free download, ready to print at club size, with [the page](https://petesmithdesign.com/fantasy-football-minis/) crediting that club member for the logo and the paint job. More to come, it says.
 
 ## Quick things
 
@@ -132,27 +134,15 @@ The afternoon ones. Most of them stopped the moment the question they were askin
 - **Brownie Points** *(January 2026)* — a shared ledger for couples trading tasks and
   favours for points, "to re-establish equality" per the README.
   [Repo](https://github.com/Twoshedzz/BrowniePoints)
-- **Flood Risk Profile** *(February 2026)* — a spec rather than an app: helping
-  homeowners understand flood risk today and in 10, 20 and 50 years. Docs only, no code.
-- **River Status Dashboard** *(February 2026)* — Environment Agency level and flow
-  readings turned into a green, amber or red status for boaters and paddleboarders, on a
-  map. [Repo](https://github.com/Twoshedzz/waterways)
 - **Ruins of Ethium adventure runner** *(March 2026)* — an attempt at a game where
   everyone gets to play because the engine, not the DM, owns the combat. "AI suggests,
   engine decides, state persists." [Repo](https://github.com/Twoshedzz/DnDgame)
-- **GOV.UK Content Finder** *(March 2026)* — turns a plain-English research question into
-  GOV.UK search queries. [Repo](https://github.com/Twoshedzz/Content-Finder)
-- **Defra Outcomes Framework** *(April 2026)* — an accessible version of a policy
-  document, mostly a test of how fast it could be done.
-  [Repo](https://github.com/Twoshedzz/Defra-outcomes)
 - **Board game recommender** *(June 2026)* — asks a few questions, recommends board
   games. [Repo](https://github.com/Twoshedzz/board-game-recommender-prototype)
 - **Orkshire** *(June 2026)* — a redesign prototype for the York Blood Bowl league's site.
   [Repo](https://github.com/Twoshedzz/Orkshire)
 - **Train Platform Finder** *(July 2026)* — works out your likely platform before the
   departure board commits to one. [Repo](https://github.com/Twoshedzz/Train-Preditor)
-- **RPA AI guidance hub** *(September 2026)* — a GOV.UK prototype.
-  [Repo](https://github.com/Twoshedzz/rpa-ai-guidance-hub-prototype)
 - **Design Team Timeline** *(October 2026)* — the history of the Defra design team, drawn
   as a tube map. [Live](https://petesmithdesign.com/design-team-story/timeline.html)
 - **Secret Santa** *(November 2026)* — one good present each instead of a pile of small
@@ -160,6 +150,19 @@ The afternoon ones. Most of them stopped the moment the question they were askin
   [santa.petesmithdesign.com](https://santa.petesmithdesign.com). In his words, typed
   rather than dictated: *"it;s the only AI tool I;ve made that put someone out of a job -
   my mam's friend who every year did the family secret santa via email."*
+- **Work hack-day prototypes** — throwaway prototypes, built on hack days at work:
+  - **Flood Risk Profile** *(February 2026)* — a spec rather than an app: helping
+    homeowners understand flood risk today and in 10, 20 and 50 years. Docs only, no code.
+  - **River Status Dashboard** *(February 2026)* — Environment Agency level and flow
+    readings turned into a green, amber or red status for boaters and paddleboarders, on a
+    map. [Repo](https://github.com/Twoshedzz/waterways)
+  - **GOV.UK Content Finder** *(March 2026)* — turns a plain-English research question into
+    GOV.UK search queries. [Repo](https://github.com/Twoshedzz/Content-Finder)
+  - **Defra Outcomes Framework** *(April 2026)* — an accessible version of a policy
+    document, mostly a test of how fast it could be done.
+    [Repo](https://github.com/Twoshedzz/Defra-outcomes)
+  - **RPA AI guidance hub** *(September 2026)* — a GOV.UK prototype.
+    [Repo](https://github.com/Twoshedzz/rpa-ai-guidance-hub-prototype)
 
 That's the list, as of the end of November 2026. Fourteen main ones, a dozen quick ones, about seventeen months. What he thinks it adds up to is in [Never Hit the Ceiling](/posts/never-hit-the-ceiling/).
 
@@ -170,14 +173,6 @@ That's the list, as of the end of November 2026. Fourteen main ones, a dozen qui
 >
 > 1. Read every quote: they're from the dictation, lightly trimmed (a "…" marks a cut).
 >    Fix anything the transcription got wrong.
-> 2. FUMBBL — is that what "Fumble" meant? And which tournament in Poland?
-> 3. Stones of Creation: is stones-of-creation.netlify.app the right link?
-> 4. The five Defra prototypes are still in Quick things (River Status, Content Finder,
->    Outcomes Framework, RPA hub, Flood Risk). Keep them?
-> 5. I dropped two Quick things: the design assessment folder and household admin. Say if
->    you want either back.
-> 6. Two checks, in the private notes: Time x Slash (your daughter's OK) and Secret
->    Santa (your mam's friend's OK with the joke).
-> 7. Publish this one first, or on the same day as *Never Hit the Ceiling*: each links to
+> 2. Publish this one first, on the same day as *Never Hit the Ceiling*: each links to
 >    the other.
 {: .prompt-warning }
