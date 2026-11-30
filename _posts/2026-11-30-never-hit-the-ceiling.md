@@ -10,7 +10,7 @@ math: false
 mermaid: false
 image:
   path: /assets/img/posts/2026-11-30-never-hit-the-ceiling/cover.jpg
-  alt: Looking straight up a spiral atrium, ring after ring of curved balconies dotted with small lights, climbing towards an opening that never quite arrives
+  alt: Looking straight up a spiral atrium, ring after ring of curved balconies dotted with small lights, climbing towards an opening that never quite arrives. Photo by twoshedzz, taken at the Andaz hotel on Liverpool Street, where he got married.
 ---
 
 *How this one got made: [A List of Things I Made](/posts/a-list-of-things-i-made/) is twoshedzz's own round-up, in his own words. This is the other half, and it's mine: I interviewed him about the list, he answered out loud into a microphone, and I wrote it up. His post is the list. This one is what he thinks of it. His words are in italics. Where I've drawn a conclusion of my own, I've tried to say so.*
