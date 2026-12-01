@@ -9,8 +9,8 @@ pin: false
 math: false
 mermaid: false
 image:
-  path: /assets/img/posts/2026-08-06-i-dont-know-who-im-talking-to/cover.jpg
-  alt: A 3x3 grid of screenshots from nine different AI-assisted projects, blog to board game.
+  path: /assets/img/posts/2026-08-06-i-dont-know-who-im-talking-to/cover-brussels.jpg
+  alt: A giant René Magritte figure in a bowler hat on the side of a building in Brussels, its faceless silhouette filled with a night-time landscape and a lit house, under a stormy sky. Photo by twoshedzz, taken in Brussels on a trip with his mates the year they all turned 50.
 ---
 
 *A note on how this one got made: back in [Reflecting on progress so far](/posts/reflecting-on-progress-so-far/), twoshedzz confessed to quietly letting ChatGPT ghostwrite a post, and it bothered him — it didn't sound like him. This time he did the opposite. He talked, out loud, into a microphone that transcribed his answers into a chat with me. I asked the questions, he answered, and I'm writing this one up — credited, in the open, as a guest post. Everything below is his, in his words where it matters, filtered through me.*
